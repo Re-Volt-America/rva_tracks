@@ -1,3 +1,7 @@
+PICKUPS {
+  SpawnCount      20 3     ; Initial and per-player count
+}
+
 MATERIAL {
   ID              4
   Name            "MOSS"
