@@ -1,3 +1,0 @@
-PICKUPS {
-  SpawnCount      12 3      ; Initial and per-player count
-}
