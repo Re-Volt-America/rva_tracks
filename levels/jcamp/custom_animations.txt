@@ -1,0 +1,363 @@
+{
+MODEL   1   "wfall"
+MODEL   2   "bfly1"
+MODEL   3   "bfly2"
+MODEL   4   "spikes"
+MODEL   5   "lb"
+MODEL   6   "lw"
+MODEL   7   "spider"
+MODEL   8   "frog"
+MODEL   9   "snake"
+
+SFX   4   "spikes"
+ 
+ANIMATION {
+  Slot                      1
+  Name                      "wfall"
+  Mode                      0
+  BONE {
+    BoneID                  0
+    ModelID                 1  }
+  KEYFRAME {
+    FrameNr                 0
+    Time                    1.5
+    Type                    0
+    BONE {
+	  BoneID                0
+      RotationAxis          0.000 0.000 -1.000
+      RotationAmount        360  } } }
+	  
+ANIMATION {
+  Slot                      2
+  Name                      "wfall2"
+  Mode                      0
+  BONE {
+    BoneID                  0
+    ModelID                 1  }
+  KEYFRAME {
+    FrameNr                 0
+    Time                    1.25
+    Type                    0
+    BONE {
+	  BoneID                0
+      RotationAxis          0.000 0.000 -1.000
+      RotationAmount        360  } } }
+	  
+ANIMATION {
+  Slot                      3
+  Name                      "bfly"
+  Mode                      2
+  BONE {
+    BoneID                  0
+    ModelID                 2  }
+  BONE {
+    BoneID                  1
+    ModelID                 3  
+	OffsetTranslation       -4 -4 0
+	OffsetRotationAxis      0 0 1  
+	OffsetRotationAmount    0 }
+  BONE {
+    BoneID                  2
+    ModelID                 3  
+	OffsetTranslation       4 -4 0
+	OffsetRotationAxis      0 0 1  
+	OffsetRotationAmount    180 }
+  KEYFRAME {
+    FrameNr                 0
+    Time                    8
+    Type                    0
+    BONE {
+      BoneID                0
+      Translation	    	0 -1500 0  }
+    BONE {
+      BoneID                1
+      RotationAxis          0 0 1
+      RotationAmount        10440  }
+    BONE {
+      BoneID                2
+      RotationAxis          0 0 1
+      RotationAmount        -10440  }
+  KEYFRAME {
+    FrameNr                 1
+    Time                    8
+    Type                    0
+    BONE {
+      BoneID                0
+      Translation	    	0 1500 0  }
+    BONE {
+      BoneID                1
+      RotationAxis          0 0 1
+      RotationAmount        10440  }
+    BONE {
+      BoneID                2
+      RotationAxis          0 0 1
+      RotationAmount        -10440  }
+  KEYFRAME {
+    FrameNr                 2
+    Time                    6
+    Type                    0
+    BONE {
+      BoneID                0
+      Translation	    	0 0 0  }
+    BONE {
+      BoneID                1
+      RotationAxis          0 0 1
+      RotationAmount        -85  }
+    BONE {
+      BoneID                2
+      RotationAxis          0 0 1
+      RotationAmount        85  } } }
+	  
+ANIMATION {
+  Slot              4
+  Name              "SPIKES"
+  Mode              0
+  BONE {
+    BoneID          0
+    ModelID         4  }
+  KEYFRAME {
+    FrameNr         0
+    Time            0.1
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 295 
+	  SFX { SfxID   4
+	        Range   18
+			Looping false} } }
+  KEYFRAME {
+    FrameNr         1
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 -5 } }
+  KEYFRAME {
+    FrameNr         2
+    Time            1.8
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 -295 } }
+  KEYFRAME {
+    FrameNr         3
+    Time            0.9
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 5 } }	  }
+	  
+ANIMATION {
+  Slot              5
+  Name              "LORE"
+  Mode              0
+  BONE {
+    BoneID          0
+    ModelID         5  }
+  BONE {
+    BoneID                  1
+    ModelID                 6  
+	OffsetTranslation       0 0 110
+	OffsetRotationAxis      0 0 1  
+	OffsetRotationAmount    0 }
+  BONE {
+    BoneID                  2
+    ModelID                 6  
+	OffsetTranslation       0 0 -110
+	OffsetRotationAxis      0 0 1  
+	OffsetRotationAmount    0 }
+  KEYFRAME {
+    FrameNr         0
+    Time            40
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 18000 }
+    BONE {
+      BoneID           1
+      RotationAxis     1 0 0
+      RotationAmount   -14400 }
+    BONE {
+      BoneID           2
+      RotationAxis     1 0 0
+      RotationAmount   -14400 }	  } }
+	  
+ANIMATION {
+  Slot              6
+  Name              "SPIDER"
+  Mode              0
+  BONE {
+    BoneID          0
+    ModelID         7  }
+  KEYFRAME {
+    FrameNr         0
+    Time            1.8
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 400 0 } }
+  KEYFRAME {
+    FrameNr         1
+    Time            2.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 -5 0 } }	
+  KEYFRAME {
+    FrameNr         2
+    Time            3.0
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 -375 0 } } 
+  KEYFRAME {
+    FrameNr         3
+    Time            6.0
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 -20 0 } }	  }
+	  
+ANIMATION {
+  Slot              7
+  Name              "FROG"
+  Mode              0
+  BONE {
+    BoneID          0
+    ModelID         8  }
+KEYFRAME {
+    FrameNr         0
+    Time            7.0
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 0 } }
+  KEYFRAME {
+    FrameNr         1
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 -35 0 } }
+  KEYFRAME {
+    FrameNr         2
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 -15 0 } }	
+  KEYFRAME {
+    FrameNr         3
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 15 0 } } 
+  KEYFRAME {
+    FrameNr         4
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 35 0 } }	
+  KEYFRAME {
+    FrameNr         5
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 -35 0 } }
+  KEYFRAME {
+    FrameNr         6
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 -15 0 } }	
+  KEYFRAME {
+    FrameNr         7
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 15 0 } } 
+  KEYFRAME {
+    FrameNr         8
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 35 0 } }
+  KEYFRAME {
+    FrameNr         9
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 -35 0 } }
+  KEYFRAME {
+    FrameNr         10
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 -15 0 } }	
+  KEYFRAME {
+    FrameNr         11
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 15 0 } } 
+  KEYFRAME {
+    FrameNr         12
+    Time            0.2
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	100 35 0 } }
+  KEYFRAME {
+    FrameNr         13
+    Time            0.5
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 0 } }	  }
+	  
+ANIMATION {
+  Slot              8
+  Name              "SNAKE"
+  Mode              0
+  BONE {
+    BoneID          0
+    ModelID         9  }
+  KEYFRAME {
+    FrameNr         0
+    Time            0.1
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 350 } }
+  KEYFRAME {
+    FrameNr         1
+    Time            0.8
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 -5 } }
+  KEYFRAME {
+    FrameNr         2
+    Time            1.8
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 -340 } }
+  KEYFRAME {
+    FrameNr         3
+    Time            4.0
+    Type            0
+    BONE {
+      BoneID        0
+      Translation	0 0 5 } }	  }
+
+}

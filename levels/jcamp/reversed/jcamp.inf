@@ -1,0 +1,16 @@
+;--------------------------
+;Revolt .INF file structure
+;--------------------------
+
+NAME			'Jungle Camp'
+STARTPOS		4500 -1800 4500
+STARTROT		0.25
+STARTGRID		3
+FARCLIP			30000
+FOGSTART		250
+FOGCOLOR		35 50 40
+WORLDRGBPER     100
+MODELRGBPER		100
+INSTANCERGBPER	100
+DIFFICULTY		2
+SWEEPCAM        1

@@ -1,0 +1,21 @@
+;-----------------------------------------------
+; hotelm made by: motorhand 2026
+;-----------------------------------------------
+
+NAME			'Hotel M'
+STARTPOS		915 -1250 -9600
+STARTROT		0.00
+STARTGRID		3
+FARCLIP			40000
+FOGSTART		10000
+FOGCOLOR		20 20 20
+WORLDRGBPER     100
+MODELRGBPER		100
+INSTANCERGBPER	100
+DIFFICULTY		1
+SWEEPCAM        1
+MIRRORS			1 0 0.5 256
+ENVSTILL		'levels\hotelm\custom\envstill.bmp'
+CHALLENGE       1 30 000
+REDBOOK			0 0
+MUSIC			'levels\hotelm\custom\music\'

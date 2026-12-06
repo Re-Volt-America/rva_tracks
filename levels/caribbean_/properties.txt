@@ -1,0 +1,157 @@
+{
+
+MATERIAL {
+  	ID               4               
+  	Name             "SAND"     
+  	Color            244 193 127      
+	Spark            true             
+  	Skid             true             
+  	OutOfBounds      false            
+ 	Corrugated       true             
+ 	Moves            false            
+  	Dusty            true             
+	Roughness        0.8              
+  	Grip             0.9        
+  	Hardness         0.6         
+	DefaultSound     -1              
+  	SkidSound        7             
+  	ScrapeSound      5                
+  	SkidColor        225 206 154   
+  	CorrugationType  1                
+  	DustType         2                
+  	Velocity         0.0 0.0 0.0      
+}
+
+MATERIAL {
+  ID              10                            
+  Name            "water"
+  Color           184 255 242                  
+
+  Skid            true                          
+  Spark           true                          
+  OutOfBounds     false                         
+  Corrugated      true                         
+  Moves           false                     
+  Dusty           true                        
+
+  Roughness       0.5              
+  Grip            0.5            
+  Hardness        0.5         
+
+  DefaultSound    -1                  
+  SkidSound       7                   
+  ScrapeSound     5                           
+
+  SkidColor       121 248 248              
+  CorrugationType 2                             
+  DustType        1                        
+  Velocity        0.000000 0.000000 0.000000  
+}
+
+CORRUGATION {
+  	ID              1                            
+  	Name            "SAND"                     
+	Amplitude       1                  
+ 	Wavelength      80 80
+        }
+
+CORRUGATION {
+  	ID              2                            
+  	Name            "WATER"                     
+	Amplitude       1                  
+ 	Wavelength      80 80
+        }
+
+DUST {
+  	ID              1                             
+  	Name            "WATER"                        
+	SparkType       29                             
+  	ParticleChance  0.600000                      
+  	ParticleRandom  0.600000                      
+	SmokeType       29                            
+ 	SmokeChance     0.300000                      
+  	SmokeRandom     0.600000                      
+}
+
+DUST {
+  	ID              2                             
+  	Name            "SAND"                        
+	SparkType       5                             
+  	ParticleChance  5.000000                      
+  	ParticleRandom  0.000000                      
+	SmokeType       30                            
+ 	SmokeChance     9.000000                      
+  	SmokeRandom     0.100000                      
+}
+
+SPARK {
+  ID              5                          
+  Name            "SAND"                   
+  CollideWorld    true                    
+  CollideObject   true                  
+  CollideCam      true                   
+  HasTrail        false             
+  FieldAffect     true                    
+  Spins           false                     
+  Grows           false                     
+  Additive        false                 
+  Horizontal      false                  
+  Size            1.400000 1.400000         
+  UV              0.937500 0.000000             
+  UVSize          0.062500 0.062500          
+  TexturePage     47                        
+  Color           207 187 135               
+  Mass            0.100000                      
+  Resistance      0.020000                 
+  Friction        0.700000                 
+  Restitution     0.500000          
+  LifeTime        0.600000                
+  LifeTimeVar     0.100000                 
+  SpinRate        0.000000                
+  SpinRateVar     0.000000                
+  SizeVar         0.000000              
+  GrowRate        0.000000                
+  GrowRateVar     0.000000           
+
+  TrailType       -1                        
+}
+
+SPARK {
+  	ID              29                             
+  	Name     "WATERDROPS"                        
+	CollideWorld    false                          
+  	CollideObject   false                          
+  	CollideCam      false                          
+  	HasTrail        false                         
+  	FieldAffect     false                          
+  	Spins           true                         
+  	Grows           true                          
+  	Additive        true                         
+  	Horizontal      false                         
+	Size            20.000000 20.000000             
+  	UV              0.000000 0.500000             
+  	UVSize          0.250000 0.250000             
+  	TexturePage     47                            
+  	Color           0 204 203                  
+	Mass            0.050000                      
+  	Resistance      0.020000                      
+  	Friction        0.000000                      
+  	Restitution     0.000000                      
+	LifeTime        0.300000                      
+  	LifeTimeVar     0.000000                      
+	SpinRate        80.000000                      
+  	SpinRateVar     10.000000                      
+	SizeVar         10.000000                      
+  	GrowRate        0.000000                      
+  	GrowRateVar     36.000000                      
+	TrailType       -1                            
+}
+
+PICKUPS {
+  SpawnCount      5 2                         
+  EnvColor        128 96 0                   
+  LightColor      128 96 0                    
+}
+
+}
+

@@ -1,0 +1,20 @@
+;--------------------------
+;Revolt .INF file structure
+;--------------------------
+
+NAME            'Caribbean Mayhem'        
+STARTPOS	100 -355 22220
+STARTROT	0.5
+DIFFICULTY      1                                    
+OBTAIN          0
+CHALLENGE       0 31 056
+FARCLIP         60000                               
+FOGSTART        50000                              
+FOGCOLOR        0 0 0 		
+VERTFOGSTART	0		
+VERTFOGEND	0		
+WORLDRGBPER     100             
+MODELRGBPER	100		
+INSTANCERGBPER	100		
+MIRRORS		0 0.75 0 256
+MUSIC           'levels\caribbean_\custom\Les pieds palmés.ogg'
