@@ -20,7 +20,7 @@ WORLDRGBPER            40                                 ;RGB percent of origin
 MODELRGBPER            40                                 ;RGB percent of original model (cars, etc.) gouraud
 INSTANCERGBPER         40                                 ;RGB percent of original instance (decorations, etc.) gouraud
 MIRRORS                0 0.85 0.25 4096                   ;Type - mix - intensity start - distance
-;MUSIC                 'redbook\track11.ogg'              ;supported formats are mp3, ogg and wav
+MUSIC                 'music/io/snazzy'              ;supported formats are mp3, ogg and wav
 REDBOOK                4 9                                ;Redbook soundtrack if redbook folder is present. Two values, first and last track.
 SHADOWBOX              -50                                ;Changes the contrast/brightness or the shadows on the track, default -96.
 ROCK                   0 0 0 0                            ;Rocking effect like on Toytanic.
